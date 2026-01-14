@@ -1,0 +1,20 @@
+meta {
+  name: Upload File
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://127.0.0.1:8000/upload
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  myfile: @file(C:\Users\Natdanai\Pictures\fact01.png)
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

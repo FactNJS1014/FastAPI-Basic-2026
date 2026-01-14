@@ -1,0 +1,21 @@
+meta {
+  name: GET Example
+  type: http
+  seq: 4
+}
+
+get {
+  url: http://127.0.0.1:8000/search?name=fact&age=23
+  body: none
+  auth: inherit
+}
+
+params:query {
+  name: fact
+  age: 23
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
